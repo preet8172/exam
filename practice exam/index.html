@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Inventory Manager</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+    <h1>Product Inventory</h1>
+
+    <form id="productForm" class="entry-form">
+        <input type="text" id="title" placeholder="Product Name" required>
+        <input type="number" id="price" placeholder="Price (₹)" required>
+        <input type="text" id="category" placeholder="Category">
+        <input type="text" id="image" placeholder="Image URL">
+        <button type="submit" class="btn-add" id="submitBtn">Save Product</button>
+    </form>
+
+    <div class="toolbar">
+        <input type="text" id="searchBar" placeholder="Search by name...">
+        <input type="text" id="catFilter" placeholder="Filter by category...">
+        <select id="priceSort">
+            <option value="">Sort by Price</option>
+            <option value="asc">Low to High</option>
+            <option value="desc">High to Low</option>
+        </select>
+    </div>
+
+    <div id="productContainer"></div>
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
